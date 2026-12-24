@@ -77,7 +77,7 @@ An AI-powered interview preparation and resume analysis system.
 ## 🤝 Let's Connect!
 
 - GitHub: [@vanshika980-zo](https://github.com/vanshika980-zo)
-- LinkedIn: linkedin.com/in/hey-vanshika
+- LinkedIn: www.linkedin.com/in/hey-vanshika
 - Email: vnshikaverma07@gmai.com
 
 ✨ *Learning, building, and growing one project at a time.*
