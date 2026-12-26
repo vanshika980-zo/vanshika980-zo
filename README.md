@@ -12,8 +12,6 @@ I'm a Computer Science Engineering student passionate about building user-friend
 
 👩‍💻 Working on improving my development skills through hands-on projects.
 
-📫 Reach me at: [Your Email Address]
-
 ---
 
 ## 🛠️ Tech Stack
